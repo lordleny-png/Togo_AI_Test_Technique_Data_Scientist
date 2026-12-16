@@ -40,6 +40,21 @@ jupyter notebook
 ```
 
 Ouvrir `Togo_AI_Test_Technique.ipynb`.
+   ## Structure du projet
+
+```text
+customer-churn-prediction/
+│
+├── data/
+│   ├── train.csv
+│   ├── test.csv
+│   └── data_descriptions.csv
+│
+├── customer_churn_prediction.ipynb
+├── predictions.csv
+├── requirements.txt
+└── README.md
+```
 
 ## Exécution
 
